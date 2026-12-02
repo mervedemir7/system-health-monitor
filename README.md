@@ -58,7 +58,7 @@ Bu script, **Görev Zamanlayıcı (Task Scheduler)** ile her sabah otomatik çal
 
 ## 👤 Yazar
 
-[Adın Soyadın] — YBS Mezunu, IT Destek pozisyonuna başvuru sürecinde geliştirildi.
+[Merve Demir] 
 
 ## 📄 Lisans
 
